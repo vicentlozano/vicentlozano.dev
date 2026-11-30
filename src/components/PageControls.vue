@@ -13,8 +13,12 @@ const { isDark, toggleMode } = useThemeMode()
 // El idioma al que se cambia (el que muestra el botón)
 const nextLanguage = computed(() => (language.value === 'es' ? 'en' : 'es'))
 
-// Textos de cada botón: los usan el tooltip (se ve al pasar el ratón) y el aria-label (lectores
-// de pantalla; también en táctil, donde no hay tooltip). El de idioma, en el idioma de destino
+// Tooltips solo con ratón: en táctil, al tocar, el navegador simula el hover y el tooltip se
+// quedaría abierto. Ahí basta el aria-label
+const canHover = window.matchMedia('(hover: hover)').matches
+
+// Textos de cada botón: los usan el tooltip y el aria-label (lectores de pantalla).
+// El de idioma, en el idioma de destino
 const languageLabel = computed(() => t('actions.switchLanguage'))
 const themeLabel = computed(() =>
   isDark.value ? t('actions.themeToLight') : t('actions.themeToDark'),
@@ -24,7 +28,7 @@ const themeLabel = computed(() =>
 <template>
   <div class="d-flex flex-column ga-2">
     <!-- Tooltips a la izquierda: los botones están pegados al borde derecho de la tarjeta -->
-    <v-tooltip :text="languageLabel" location="left">
+    <v-tooltip :text="languageLabel" location="left" :disabled="!canHover">
       <template #activator="{ props }">
         <v-btn
           v-bind="props"
@@ -41,7 +45,7 @@ const themeLabel = computed(() =>
       </template>
     </v-tooltip>
 
-    <v-tooltip :text="themeLabel" location="left">
+    <v-tooltip :text="themeLabel" location="left" :disabled="!canHover">
       <template #activator="{ props }">
         <v-btn
           v-bind="props"
