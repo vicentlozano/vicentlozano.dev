@@ -1,0 +1,183 @@
+{
+  "actions": {
+    "downloadCv": "Descargar CV",
+    "contact": "Escríbeme",
+    "language": "Idioma",
+    "switchLanguage": "Switch to English",
+    "themeToLight": "Cambiar a tema claro",
+    "themeToDark": "Cambiar a tema oscuro"
+  },
+  "hero": {
+    "status": "Disponible desde diciembre · Calpe",
+    "firstName": "Vicent",
+    "lastName": "Lozano",
+    "role": "Desarrollador full stack",
+    "tagline": "Construyo funcionalidades completas, del modelo de datos en AWS a la interfaz en Vue y la app en Flutter."
+  },
+  "photo": {
+    "alt": "Vicent Lozano"
+  },
+  "projects": {
+    "label": "Últimos proyectos",
+    "items": {
+      "comms": {
+        "title": "Comunicaciones automatizadas en el CRM",
+        "text": "WhatsApp Business (API de Meta), email y SMS desde un mismo sitio: mensajes que salen solos, conversaciones, plantillas y envíos masivos.",
+        "bubbles": {
+          "auto": {
+            "tag": "Automático",
+            "text": "Tu pedido ya está en camino. Te avisamos cuando llegue.",
+            "meta": "WhatsApp · 10:42"
+          },
+          "reply": {
+            "text": "¡Genial, gracias!",
+            "meta": "10:43 ✓✓"
+          },
+          "scheduled": {
+            "tag": "Programado",
+            "text": "Newsletter de marzo enviada a todos los clientes",
+            "meta": "Email · 09:00"
+          }
+        }
+      },
+      "modules": {
+        "title": "Módulos completos, de la API a la interfaz",
+        "text": "Leads, encuestas, guías y newsletters: modelo de datos, API en Node, web de distribuidores y backoffice.",
+        "pipeline": {
+          "api": "API · Node",
+          "web": "Web distribuidores",
+          "backoffice": "Backoffice"
+        },
+        "features": {
+          "leads": "Leads",
+          "surveys": "Encuestas",
+          "guides": "Guías",
+          "newsletters": "Newsletters"
+        }
+      },
+      "redesign": {
+        "title": "Rediseño de la web de distribuidores",
+        "text": "Nueva interfaz responsive, mensajes de error que explican cómo seguir y tours guiados en las secciones clave.",
+        "tour": "Paso 2 de 4 · Nuevo pedido",
+        "error": "No se pudo guardar el pedido.",
+        "retry": "Reintentar"
+      },
+      "app": {
+        "title": "App de venta directa en Flutter",
+        "text": "Refactor completo de la app y nuevo flujo de contratación desde el móvil, publicada en App Store y Google Play.",
+        "steps": {
+          "plan": "Tarifa",
+          "details": "Datos",
+          "done": "Contratado"
+        }
+      }
+    }
+  },
+  "front": {
+    "label": "Front-end",
+    "title": "Interfaces modernas y responsive",
+    "text": "Aplicaciones en Vue 3 con Vuetify y Quasar: intuitivas para quien las usa a diario y cómodas en cualquier pantalla."
+  },
+  "mobile": {
+    "label": "Móvil",
+    "title": "Apps para iOS y Android",
+    "text": "Con Flutter y Capacitor: de la primera versión a la publicación en App Store y Google Play, con refactors y mantenimiento de las dos plataformas.",
+    "buy": "Comprar",
+    "published": "Publicada en"
+  },
+  "backend": {
+    "label": "Backend",
+    "title": "APIs y serverless en AWS",
+    "text": "Node.js y Express para las APIs; Lambda, DynamoDB y S3 para servicios que escalan sin servidores que mantener.",
+    "diagram": "Una API en Express y una tarea programada llaman a Lambda, que guarda los datos en DynamoDB y S3"
+  },
+  "experience": {
+    "label": "Experiencia",
+    "hint": "Pulsa un trabajo para ver el detalle",
+    "back": "Volver",
+    "jobs": {
+      "likes": {
+        "company": "Likes Telecom",
+        "dates": "2025–2026",
+        "role": "Desarrollador full stack",
+        "summary": "Comunicaciones automatizadas, módulos completos y app móvil para un CRM de telecomunicaciones.",
+        "points": [
+          {
+            "title": "Comunicaciones automatizadas del CRM.",
+            "text": "WhatsApp Business con la API de Meta, email y SMS: conversaciones, plantillas y envíos masivos."
+          },
+          {
+            "title": "Arquitectura serverless en AWS.",
+            "text": "Lambda, DynamoDB, S3, tareas programadas y CDK."
+          },
+          {
+            "title": "Módulos completos.",
+            "text": "De la API en Node a la interfaz en Vue: leads, encuestas, guías, ayuda y newsletters."
+          },
+          {
+            "title": "Rediseño de la web de distribuidores.",
+            "text": "Responsive, con mensajes de error claros y tours guiados."
+          },
+          {
+            "title": "App en Flutter.",
+            "text": "Refactor completo, venta directa y publicación en App Store y Google Play."
+          }
+        ]
+      },
+      "autis": {
+        "company": "AUTIS Ingenieros",
+        "dates": "2024–2025",
+        "role": "Full stack · FP Dual",
+        "summary": "Aplicaciones web con datos en tiempo real, de la interfaz a la base de datos.",
+        "points": [
+          {
+            "title": "Frontend y backend.",
+            "text": "Vue 3 y Quasar en el cliente; Node, Express y Mongoose en el servidor."
+          },
+          {
+            "title": "Autenticación.",
+            "text": "JWT y control de acceso por roles."
+          },
+          {
+            "title": "Tiempo real.",
+            "text": "REST, WebSocket y MQTT."
+          },
+          {
+            "title": "Bases de datos.",
+            "text": "SQL Server, PostgreSQL, MongoDB y MariaDB."
+          }
+        ]
+      }
+    }
+  },
+  "education": {
+    "label": "Formación",
+    "items": {
+      "daw": {
+        "title": "Técnico Superior en Desarrollo de Aplicaciones Web",
+        "center": "IES Jaume II el Just",
+        "dates": "2023–2025"
+      },
+      "highSchool": {
+        "title": "Bachillerato",
+        "center": "IES Hort de Feliu",
+        "dates": "2012–2014"
+      }
+    }
+  },
+  "quote": {
+    "label": "Recomendación",
+    "text": "«Le importa que las cosas funcionen y también que se vean bien.»",
+    "author": "Responsable IT · Likes Telecom",
+    "note": "Carta completa disponible bajo petición"
+  },
+  "stack": {
+    "label": "Stack",
+    "listLabel": "Tecnologías"
+  },
+  "contact": {
+    "email": "Email",
+    "github": "GitHub",
+    "linkedin": "LinkedIn"
+  }
+}

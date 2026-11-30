@@ -1,0 +1,21 @@
+{
+  "Componente Vue (TS)": {
+    "scope": "vue",
+    "prefix": "vts",
+    "description": "Componente Vue con <script setup lang=\"ts\">, template y style scoped",
+    "body": [
+      "<script setup lang=\"ts\">",
+      "$1",
+      "</script>",
+      "",
+      "<template>",
+      "  <div>$2</div>",
+      "</template>",
+      "",
+      "<style scoped>",
+      "$3",
+      "</style>",
+      ""
+    ]
+  }
+}

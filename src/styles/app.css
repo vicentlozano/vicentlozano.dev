@@ -1,0 +1,67 @@
+/*
+ * Estilos globales propios. Vuetify resuelve reset, tema y componentes; aquí solo va lo que no
+ * cubre. Los estilos de cada tarjeta van en su componente (<style scoped>).
+ */
+
+/*
+ * Tipografía. Vuetify lee texto y títulos de --v-font-body / --v-font-heading.
+ * --font-mono es nuestra: etiquetas y datos. Las fuentes se cargan en plugins/vuetify.ts
+ */
+:root {
+  --v-font-body: 'Hanken Grotesk Variable', 'Segoe UI', system-ui, sans-serif;
+  --v-font-heading: 'Bricolage Grotesque Variable', 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, Consolas, monospace;
+}
+
+/*
+ * Fuente sin tocar tamaño ni peso, para combinar con los roles de Vuetify:
+ * <h3 class="text-title-medium font-weight-bold font-heading">
+ * (Vuetify solo usa la de títulos hasta text-title-large; por debajo, la de texto)
+ */
+.font-heading {
+  font-family: var(--v-font-heading);
+}
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+/*
+ * Flechas animadas de los diagramas SVG: cada una se dibuja dos veces, la línea de fondo y encima
+ * la discontinua (--live). -28 = 2 × (4 + 10), múltiplo del patrón: el bucle no da saltos
+ */
+.flow-line {
+  fill: none;
+  stroke: rgb(var(--v-theme-outline));
+  stroke-width: 1.5;
+}
+.flow-line--live {
+  stroke: rgba(var(--v-theme-primary), 0.8);
+  stroke-dasharray: 4 10;
+  animation: flow-line 1.6s linear infinite;
+}
+@keyframes flow-line {
+  to {
+    stroke-dashoffset: -28;
+  }
+}
+/* Cambio de tema de golpe, sin que cada pieza funda su color a su ritmo (useThemeMode) */
+.theme-switching *,
+.theme-switching *::before,
+.theme-switching *::after {
+  transition: none !important;
+}
+
+/*
+ * Movimiento reducido: si el visitante lo pide en su sistema, sin animaciones ni transiciones.
+ * Red de seguridad global; los efectos (luz, cuenta de cifras…) también lo comprueban en su código
+ */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

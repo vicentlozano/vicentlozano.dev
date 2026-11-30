@@ -1,0 +1,7 @@
+node_modules
+dist
+coverage
+package-lock.json
+
+# los snippets de VS Code/Cursor no admiten bien el formato de Prettier
+.vscode/*.code-snippets

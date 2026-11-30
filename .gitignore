@@ -1,0 +1,29 @@
+# Dependencias y build
+node_modules
+dist
+dist-ssr
+*.local
+.vercel
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Editor (se versiona solo la configuración compartida de VS Code/Cursor)
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/*.code-snippets
+.idea
+.DS_Store
+*.suo
+*.sw?
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Caché de TypeScript
+*.tsbuildinfo

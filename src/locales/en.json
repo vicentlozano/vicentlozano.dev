@@ -1,0 +1,183 @@
+{
+  "actions": {
+    "downloadCv": "Download CV",
+    "contact": "Get in touch",
+    "language": "Language",
+    "switchLanguage": "Cambiar a español",
+    "themeToLight": "Switch to light theme",
+    "themeToDark": "Switch to dark theme"
+  },
+  "hero": {
+    "status": "Available from December · Calpe, Spain",
+    "firstName": "Vicent",
+    "lastName": "Lozano",
+    "role": "Full stack developer",
+    "tagline": "I build complete features, from the data model on AWS to the Vue interface and the Flutter app."
+  },
+  "photo": {
+    "alt": "Vicent Lozano"
+  },
+  "projects": {
+    "label": "Recent projects",
+    "items": {
+      "comms": {
+        "title": "Automated CRM communications",
+        "text": "WhatsApp Business (Meta API), email and SMS in one place: messages that go out on their own, conversations, templates and bulk sends.",
+        "bubbles": {
+          "auto": {
+            "tag": "Automatic",
+            "text": "Your order is on its way. We'll let you know when it arrives.",
+            "meta": "WhatsApp · 10:42"
+          },
+          "reply": {
+            "text": "Great, thanks!",
+            "meta": "10:43 ✓✓"
+          },
+          "scheduled": {
+            "tag": "Scheduled",
+            "text": "March newsletter sent to every customer",
+            "meta": "Email · 09:00"
+          }
+        }
+      },
+      "modules": {
+        "title": "Complete modules, from API to interface",
+        "text": "Leads, surveys, guides and newsletters: data model, Node API, distributor web app and back office.",
+        "pipeline": {
+          "api": "API · Node",
+          "web": "Distributor web app",
+          "backoffice": "Back office"
+        },
+        "features": {
+          "leads": "Leads",
+          "surveys": "Surveys",
+          "guides": "Guides",
+          "newsletters": "Newsletters"
+        }
+      },
+      "redesign": {
+        "title": "Distributor web app redesign",
+        "text": "A new responsive interface, error messages that explain what to do next and guided tours in the key sections.",
+        "tour": "Step 2 of 4 · New order",
+        "error": "The order couldn't be saved.",
+        "retry": "Retry"
+      },
+      "app": {
+        "title": "Direct sales app in Flutter",
+        "text": "A full refactor of the app and a new in-app sign-up flow, released on the App Store and Google Play.",
+        "steps": {
+          "plan": "Plan",
+          "details": "Details",
+          "done": "Signed up"
+        }
+      }
+    }
+  },
+  "front": {
+    "label": "Front end",
+    "title": "Modern, responsive interfaces",
+    "text": "Vue 3 apps with Vuetify and Quasar: intuitive for the people who use them every day and comfortable on any screen."
+  },
+  "mobile": {
+    "label": "Mobile",
+    "title": "iOS and Android apps",
+    "text": "With Flutter and Capacitor: from the first version to App Store and Google Play releases, including refactors and maintenance on both platforms.",
+    "buy": "Buy",
+    "published": "Published on"
+  },
+  "backend": {
+    "label": "Backend",
+    "title": "APIs and serverless on AWS",
+    "text": "Node.js and Express for APIs; Lambda, DynamoDB and S3 for services that scale with no servers to maintain.",
+    "diagram": "An Express API and a scheduled task call Lambda, which stores data in DynamoDB and S3"
+  },
+  "experience": {
+    "label": "Experience",
+    "hint": "Select a job to see the details",
+    "back": "Back",
+    "jobs": {
+      "likes": {
+        "company": "Likes Telecom",
+        "dates": "2025–2026",
+        "role": "Full stack developer",
+        "summary": "Automated communications, complete modules and a mobile app for a telecom CRM.",
+        "points": [
+          {
+            "title": "Automated CRM communications.",
+            "text": "WhatsApp Business through the Meta API, email and SMS: conversations, templates and bulk sends."
+          },
+          {
+            "title": "Serverless architecture on AWS.",
+            "text": "Lambda, DynamoDB, S3, scheduled tasks and CDK."
+          },
+          {
+            "title": "Complete modules.",
+            "text": "From the Node API to the Vue interface: leads, surveys, guides, help and newsletters."
+          },
+          {
+            "title": "Distributor web app redesign.",
+            "text": "Responsive, with clear error messages and guided tours."
+          },
+          {
+            "title": "Flutter app.",
+            "text": "Full refactor, direct sales and releases on the App Store and Google Play."
+          }
+        ]
+      },
+      "autis": {
+        "company": "AUTIS Ingenieros",
+        "dates": "2024–2025",
+        "role": "Full stack · Dual vocational training",
+        "summary": "Web applications with real-time data, from the interface to the database.",
+        "points": [
+          {
+            "title": "Front end and back end.",
+            "text": "Vue 3 and Quasar on the client; Node, Express and Mongoose on the server."
+          },
+          {
+            "title": "Authentication.",
+            "text": "JWT and role-based access control."
+          },
+          {
+            "title": "Real time.",
+            "text": "REST, WebSocket and MQTT."
+          },
+          {
+            "title": "Databases.",
+            "text": "SQL Server, PostgreSQL, MongoDB and MariaDB."
+          }
+        ]
+      }
+    }
+  },
+  "education": {
+    "label": "Education",
+    "items": {
+      "daw": {
+        "title": "Higher Technician in Web Application Development",
+        "center": "IES Jaume II el Just",
+        "dates": "2023–2025"
+      },
+      "highSchool": {
+        "title": "High school diploma (Bachillerato)",
+        "center": "IES Hort de Feliu",
+        "dates": "2012–2014"
+      }
+    }
+  },
+  "quote": {
+    "label": "Recommendation",
+    "text": "“He cares that things work, and also that they look good.”",
+    "author": "Head of IT · Likes Telecom",
+    "note": "Full letter available on request"
+  },
+  "stack": {
+    "label": "Stack",
+    "listLabel": "Technologies"
+  },
+  "contact": {
+    "email": "Email",
+    "github": "GitHub",
+    "linkedin": "LinkedIn"
+  }
+}
